@@ -1,1 +1,7 @@
-\begin{equation} \begin{bmatrix} x & \dot{x} & \theta & \dot{\theta} & L & m & M \end{bmatrix} \end{equation}
+# micpy
+A python package for microscopic image analysis
+
+## Install micpy
+pip install micpy
+
+## Use micpy by an example
